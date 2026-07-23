@@ -12,9 +12,19 @@ inputTarefa.addEventListener('keydown', function(event) {
         });
 
 function adicionar(){
-    let tarefa = String(inputTarefa.value) 
-    let novaTarefa = document.createElement("p") 
+    var tarefa = String(inputTarefa.value) 
+    var novaTarefa = document.createElement("p")
+    var checkbox = document.createElement("input")
+    checkbox.type = 'checkbox'
+    checkbox.id = 'checkbox'
+    novaTarefa.style.cssText = 'display: inline; padding: 10px;'
+    checkbox.style.cssText = 'display: inline;'
     novaTarefa.textContent = `${tarefa}` 
-    tarefaPen.appendChild(novaTarefa) 
+    tarefaPen.append(novaTarefa, checkbox) 
     inputTarefa.value = ''
+
+    checkbox.addEventListener('change', function(checkFin){
+    novaTarefa.style.cssText = 'text-decoration: line-through; color: gray;'
+})
 }
+
