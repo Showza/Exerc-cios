@@ -11,8 +11,8 @@
         <div class="card">
             <h1>Adicione sua tarefa</h1>
             <div>
-                <form action="" method="post" onkeypress="return">
-                    <label for="tarefa">Digite sua tarefa: </label>
+                <form action="" method="post" onkeypress="return" id="tarefa" required>
+                    <label for ="tarefa">Digite sua tarefa: </label>
                     <input type="text" id="inputTarefa" name="inputTarefa" required keypress>
                     <input type="button" value="Adicionar" onclick="adicionar()">
                 </form>
@@ -21,10 +21,6 @@
         <div class="card">
             <h1>Tarefas pendentes</h1>
             <div id="campoTarefasPen"></div>
-        </div>
-        <div class="card">
-            <h1>Tarefas finalizadas</h1>
-            <div id="campoTarefasFin"></div>
         </div>
     </main>
 

@@ -17,9 +17,8 @@ body{
 
 main{
     height: 100vh;
-    display: grid;
-    grid-template-columns: auto auto auto;
-    gap: 5px;
+    display: flex;
+    justify-content: space-evenly;
 }
 
 .card{
@@ -28,7 +27,6 @@ main{
     padding: 10px;
     margin: 10px;
     border-radius: 10px;
-    height: 70%;
-    max-height: 550px;
+    width: 40vw;
 }
 
