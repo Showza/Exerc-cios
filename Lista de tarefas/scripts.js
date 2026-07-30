@@ -14,16 +14,15 @@ function adicionar() {
     if (inputTarefa.value.length !== 0 && isNaN(inputTarefa.value)) {
         let tarefa = String(inputTarefa.value)
         let novaTarefa = document.createElement("p")
-        let checkbox = document.createElement("input")
-        checkbox.type = 'checkbox'
-        novaTarefa.style.cssText = 'display: inline; padding: 10px;'
-        checkbox.style.cssText = 'display: inline'
+        let checkbox = document.createElement("div")
+        novaTarefa.classList.add('novaTarefa')
+        checkbox.classList.add('checkbox')
         novaTarefa.textContent = `${tarefa}`
         tarefaPen.append(novaTarefa, checkbox)
         inputTarefa.value = ''
 
         checkbox.addEventListener('mousedown', function (checkFin) {
-            novaTarefa.style.cssText = 'display: inline; padding: 10px; text-decoration: line-through; color: gray;'
+            novaTarefa.style.cssText = 'text-decoration: line-through; color: gray;'
         })
 
     }

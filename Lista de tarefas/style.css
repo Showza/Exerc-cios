@@ -30,3 +30,28 @@ main{
     width: 40vw;
 }
 
+#campoTarefasPen{
+    display: grid;
+    grid-template-columns: 70% auto;
+    align-items: center;
+}
+
+.novaTarefa{
+    background-color: rgba(255, 0, 0, 0.37);
+    margin: 5px;
+    padding: 0px 5px;
+}
+
+.checkbox{
+    width: 20px;
+    height: 20px;
+    border: 2px solid black;
+    border-radius: 4px;
+    margin-left: 5px;
+}
+
+.checkbox:hover{
+    cursor: pointer;
+    border: 2px solid rgb(0, 162, 255);
+    
+}
